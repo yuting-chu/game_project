@@ -1,0 +1,19 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE temporary files
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and local environment files
+*.log
+*.tmp
+.env
+.env.local
+
+# Tech-stack specific ignore rules (e.g., node_modules/, __pycache__/, build/)
+# will be added once the game engine / language is finalized.
